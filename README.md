@@ -263,6 +263,7 @@ My accepted LeetCode solutions in C++ with clean and optimized implementations.
 | [0150-evaluate-reverse-polish-notation](https://github.com/rishabh9195/leetcode-solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0171-excel-sheet-column-number](https://github.com/rishabh9195/leetcode-solutions/tree/master/0171-excel-sheet-column-number) |
 | [0202-happy-number](https://github.com/rishabh9195/leetcode-solutions/tree/master/0202-happy-number) |
+| [0258-add-digits](https://github.com/rishabh9195/leetcode-solutions/tree/master/0258-add-digits) |
 | [0326-power-of-three](https://github.com/rishabh9195/leetcode-solutions/tree/master/0326-power-of-three) |
 | [0365-water-and-jug-problem](https://github.com/rishabh9195/leetcode-solutions/tree/master/0365-water-and-jug-problem) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/rishabh9195/leetcode-solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -596,6 +597,7 @@ My accepted LeetCode solutions in C++ with clean and optimized implementations.
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/rishabh9195/leetcode-solutions/tree/master/0258-add-digits) |
 | [1688-count-of-matches-in-tournament](https://github.com/rishabh9195/leetcode-solutions/tree/master/1688-count-of-matches-in-tournament) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/rishabh9195/leetcode-solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/rishabh9195/leetcode-solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
@@ -746,6 +748,7 @@ My accepted LeetCode solutions in C++ with clean and optimized implementations.
 ## Number Theory
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/rishabh9195/leetcode-solutions/tree/master/0258-add-digits) |
 | [1250-check-if-it-is-a-good-array](https://github.com/rishabh9195/leetcode-solutions/tree/master/1250-check-if-it-is-a-good-array) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/rishabh9195/leetcode-solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Bézout's Lemma
