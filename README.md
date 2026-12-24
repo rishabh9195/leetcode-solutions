@@ -268,6 +268,7 @@ My accepted LeetCode solutions in C++ with clean and optimized implementations.
 | [0171-excel-sheet-column-number](https://github.com/rishabh9195/leetcode-solutions/tree/master/0171-excel-sheet-column-number) |
 | [0202-happy-number](https://github.com/rishabh9195/leetcode-solutions/tree/master/0202-happy-number) |
 | [0258-add-digits](https://github.com/rishabh9195/leetcode-solutions/tree/master/0258-add-digits) |
+| [0319-bulb-switcher](https://github.com/rishabh9195/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/rishabh9195/leetcode-solutions/tree/master/0326-power-of-three) |
 | [0365-water-and-jug-problem](https://github.com/rishabh9195/leetcode-solutions/tree/master/0365-water-and-jug-problem) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/rishabh9195/leetcode-solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -714,6 +715,7 @@ My accepted LeetCode solutions in C++ with clean and optimized implementations.
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/rishabh9195/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [2396-strictly-palindromic-number](https://github.com/rishabh9195/leetcode-solutions/tree/master/2396-strictly-palindromic-number) |
 ## Binary Indexed Tree
 |  |
